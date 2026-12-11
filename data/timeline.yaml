@@ -1,3 +1,8 @@
+- Company: "Astranis"
+  Role: "Hardware Test Engineering Intern"
+  Dates: "Fall '26"
+  Highlights: "Built Python tests to validate onboard satellite propulsion systems | Simulated satellite hardware testbeds to verify tests before running them on hardware | Updated gyroscope and accelerometer drivers for radiation testing, increasing sampling rates from 15 to 83 Hz"
+
 - Company: "Arm"
   Role: "Physical Implementation Intern"
   Dates: "Summer '26"
